@@ -1,0 +1,12 @@
+{"timestamp":"2026-03-08T11:15:01.375955Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-08T11:15:01.389111Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/airflow_concept/8_schedule_preset.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-08T11:15:01.903902Z","level":"info","event":"This is the second task","logger":"task.stdout"}
+{"timestamp":"2026-03-08T11:15:01.903732Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-04-07T16:17:47.140606Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-04-07T16:17:47.147047Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/airflow_concept/8_schedule_preset.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-04-07T16:17:47.428479Z","level":"info","event":"This is the second task","logger":"task.stdout"}
+{"timestamp":"2026-04-07T16:17:47.428373Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":229}
+{"timestamp":"2026-04-07T16:21:25.264359Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":209}
+{"timestamp":"2026-04-07T16:21:25.267991Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/airflow_concept/8_schedule_preset.py","logger":"airflow.dag_processing.dagbag.BundleDagBag","filename":"dagbag.py","lineno":469}
+{"timestamp":"2026-04-07T16:21:25.407397Z","level":"info","event":"This is the second task","logger":"task.stdout"}
+{"timestamp":"2026-04-07T16:21:25.406929Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":229}
